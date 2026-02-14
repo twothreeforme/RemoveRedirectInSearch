@@ -1,0 +1,20 @@
+{
+    "name": "RedirectsToTargetsInSearchSuggest",
+    "author": "Grok-assisted",
+    "url": "",
+    "descriptionmsg": "redirectstotargets-desc",
+    "type": "other",
+    "license-name": "GPL-2.0-or-later",
+    "AutoloadClasses": {
+        "RedirectsToTargetsInSearchSuggest": "RedirectsToTargetsInSearchSuggest.php"
+    },
+    "Hooks": {
+        "PrefixSearchBackend": "RedirectsToTargetsInSearchSuggest::onPrefixSearchBackend"
+    },
+    "MessagesDirs": {
+        "RedirectsToTargetsInSearchSuggest": [
+            "i18n"
+        ]
+    },
+    "manifest_version": 2
+}
